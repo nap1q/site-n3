@@ -1,0 +1,365 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100vw;
+    background: #fff;
+    color: #292929;
+    font: 15px Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+.header, .section1, .section2, .section3, .section4, .footer {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container, .container2, .s4_container, .footer-container {
+    width: 72vw;
+}
+
+.s3_container {
+    width: 78vw;
+}
+
+/* Header */
+.header {
+    height: 9vh;
+    background: #fff;
+    border-bottom: 0.1vh solid #d6d6d6;
+}
+
+.nav {
+    width: 72vw;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 4.5vw;
+}
+
+.menu {
+    display: flex;
+    gap: 3.5vw;
+    font: 500 15px Arial, sans-serif;
+}
+
+.knopki {
+    display: flex;
+    align-items: center;
+    gap: 1.8vw;
+}
+
+.knopka_sign {
+    background: none;
+    border: none;
+    font: 15px Arial, sans-serif;
+    color: #292929;
+    cursor: pointer;
+}
+
+.knopka_green {
+    background: #01996D;
+    color: #fff;
+    border: none;
+    border-radius: 0.3vw;
+    font: 15px Arial, sans-serif;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 9.5vw;
+    height: 5.5vh;
+}
+
+.btn-large {
+    width: 11.5vw;
+    height: 6.5vh;
+}
+
+.btn_s3 {
+    width: 12.5vw;
+    height: 6.5vh;
+}
+
+/* Section 1 */
+.section1 {
+    height: 91vh;
+    background: url("BG.png") center/cover no-repeat;
+}
+
+.container {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.content {
+    width: 28vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.title {
+    font: bold 52px Georgia, "Times New Roman", serif;
+    color: #01996D;
+    line-height: 1.15;
+    height: 16vh;
+    display: flex;
+    align-items: flex-start;
+}
+
+.subtitle {
+    font: 15px/1.6 Arial, sans-serif;
+    color: #484848;
+    height: 14vh;
+    display: flex;
+    align-items: flex-start;
+}
+
+.section2 {
+    height: 145vh;
+    background: #fff;
+}
+
+.container2 {
+    display: flex;
+    flex-direction: column;
+    gap: 8vh;
+}
+
+.s2_top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.s2_titlebox {
+    width: 32vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vh;
+}
+
+.s2_tag {
+    font: 600 18px Arial, sans-serif;
+    color: #424242;
+}
+
+.s2_title {
+    font: bold 40px Georgia, "Times New Roman", serif;
+    color: #01996D;
+    line-height: 1.3;
+}
+
+.s2_desc {
+    width: 34vw;
+    font: 15px/1.6 Arial, sans-serif;
+    color: #424242;
+}
+
+.s2_cards {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card_2 {
+    position: relative;
+    top: 25vh;
+}
+
+.card_3 {
+    position: relative;
+    top: 6vh;
+}
+
+.card_header {
+    display: flex;
+    align-items: flex-end;
+}
+
+.card_num {
+    font: 110px/0.75 Georgia, "Times New Roman", serif;
+    color: rgba(1, 153, 109, 0.2);
+    position: relative;
+    z-index: 1;
+}
+
+.card_title {
+    font: bold 22px Georgia, "Times New Roman", serif;
+    color: #000;
+    position: relative;
+    bottom: 0.5vh;
+    z-index: 2;
+}
+
+.card_text {
+    font: 15px/1.6 Arial, sans-serif;
+    color: #424242;
+}
+
+.card_img {
+    width: 100%;
+    height: 45vh;
+    object-fit: cover;
+    border-radius: 0.8vw;
+}
+
+.section3 {
+    height: 92vh;
+    background: #245852;
+}
+
+.s3_left {
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3.5vh;
+}
+
+.s3_title {
+    font: bold 40px Georgia, "Times New Roman", serif;
+    color: #fff;
+    line-height: 1.3;
+}
+
+.s3_desc {
+    font: 16px/1.6 Arial, sans-serif;
+    color: #fff;
+}
+
+.s3_video {
+    width: 45vw;
+    height: 52vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.s3_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1vw;
+}
+
+.section4 {
+    height: 95vh;
+    background: #fff;
+}
+
+.s4_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.s4_left {
+    width: 34vw;
+    height: 60vh;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.s4_mainimg {
+    width: 31vw;
+    height: 54vh;
+    object-fit: cover;
+    border-radius: 1vw;
+    position: relative;
+    z-index: 1;
+}
+
+.s4_cardimg {
+    width: 15vw;
+    height: 30vh;
+    object-fit: cover;
+    border-radius: 0.4vw;
+    box-shadow: 0 0.5vh 2vh rgba(0, 0, 0, 0.12);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 2;
+}
+
+.s4_right {
+    width: 32vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3vh;
+}
+
+.s4_tag {
+    font: 600 18px Arial, sans-serif;
+    color: #424242;
+}
+
+.s4_title {
+    font: bold 40px Georgia, "Times New Roman", serif;
+    color: #01996D;
+    line-height: 1.3;
+}
+
+.s4_desc {
+    font: 15px/1.6 Arial, sans-serif;
+    color: #484848;
+}
+
+.footer {
+    height: 58vh;
+    background: #245852;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5vh;
+}
+
+.footer-logo {
+    font: bold 32px Arial, sans-serif;
+    color: #fff;
+}
+
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4vh;
+    font: 18px Arial, sans-serif;
+}
+
+.footer-menu a {
+    color: #fff;
+}
