@@ -44,7 +44,6 @@ ul {
     width: 78vw;
 }
 
-/* Header */
 .header {
     height: 9vh;
     background: #fff;
@@ -107,7 +106,6 @@ ul {
     height: 6.5vh;
 }
 
-/* Section 1 */
 .section1 {
     height: 91vh;
     background: url("BG.png") center/cover no-repeat;
